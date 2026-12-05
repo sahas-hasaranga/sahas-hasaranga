@@ -45,14 +45,10 @@
 
 ---
 
-### 📊 GitHub Analytics
+### 💡 Philosophy & Focus
 
 <div align="center">
-  <!-- GitHub Streak Stats -->
-  <img src="https://streak-stats.demolab.com?user=sahas-hasaranga&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-  <br/><br/>
-  <!-- GitHub Contribution Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sahas-hasaranga&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="95%" alt="Contribution Graph" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
 </div>
 
 <br/>
