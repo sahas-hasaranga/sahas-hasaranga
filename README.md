@@ -48,8 +48,11 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=sahas-hasaranga&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahas-hasaranga&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <!-- GitHub Streak Stats -->
+  <img src="https://streak-stats.demolab.com?user=sahas-hasaranga&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <br/><br/>
+  <!-- GitHub Contribution Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sahas-hasaranga&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="95%" alt="Contribution Graph" />
 </div>
 
 <br/>
